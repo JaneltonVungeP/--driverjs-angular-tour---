@@ -25,3 +25,21 @@ Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To u
 ## Further help
 
 To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+---
+
+## 🚀 Integração com Driver.js
+
+Este projeto também demonstra como integrar a biblioteca [Driver.js](https://driverjs.com/) para criar tours guiados e experiências interativas de onboarding.
+
+### 📦 Tecnologias
+
+- Angular 18
+- Driver.js
+- TypeScript
+- Bootstrap Icons (opcional)
+
+### 🛠️ Instalação do Driver.js
+
+```bash
+npm install driver.js
